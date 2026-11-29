@@ -1,8 +1,11 @@
 ﻿# Continuum93
+ 
+> **Notice:** Active development on this MonoGame version has ended and I will no longer be maintaining or adding features to this repository. Development has moved to a C++ / SDL3 version in a new repository: **[Continuum-93-SDL3](https://github.com/EnthusiastGuy/Continuum-93-SDL3)**.
+
 
 *A fantasy retro computer + emulator for building and running assembly-driven games and demos.*
 
-> **Status:** Released / work-in-progress  
+> **Status:** Archived — superseded by [Continuum-93-SDL3](https://github.com/EnthusiastGuy/Continuum-93-SDL3) 
 > **Community:** Discord — https://discord.gg/6AYkhnzxD9
 
 ---
